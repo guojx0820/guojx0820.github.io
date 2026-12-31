@@ -1,0 +1,28 @@
+/* SPDX-License-Identifier: MIT */
+#post-comment:has(.lm-talk){margin-top:28px;scroll-margin-top:76px;padding:0}
+#recent-posts>#post-comment:has(.lm-talk){padding:0;background:none;box-shadow:none;height:auto;display:block;width:100%}
+.lm-talk{--ink:#1c3044;--muted:#54697a;--edge:#d9e4ed;--surface:#fff;--wash:#f5f9fc;--accent:#086c70;--btn:#086c70;--glow:#dff6f3;background:linear-gradient(125deg,var(--glow),transparent 48%) top/100% 120px no-repeat,var(--surface);border:1px solid var(--edge);border-radius:20px;padding:clamp(16px,3vw,30px);color:var(--ink);font:15px/1.75 system-ui,"Microsoft YaHei",sans-serif;text-align:left;overflow-wrap:anywhere;container-type:inline-size;box-shadow:0 8px 26px #081e3708}
+[data-theme=dark] .lm-talk{--ink:#edf4fc;--muted:#aebfd2;--edge:#334353;--surface:#141c27;--wash:#101722;--accent:#76e1d2;--btn:#116960;--glow:#143735;color-scheme:dark}
+.lm-talk *{box-sizing:border-box}
+.lm-talk .lm-line{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.lm-talk .lm-split{justify-content:space-between}
+.lm-talk .lm-head{font-size:21px;font-weight:700;letter-spacing:.02em}
+.lm-talk .lm-symbol{display:grid;place-items:center;background:var(--btn);color:white;border-radius:11px 11px 11px 3px;width:34px;height:32px;font:bold 17px/1 Arial;letter-spacing:2px;padding-left:2px}
+.lm-talk .lm-sub{color:var(--muted);font-size:13px}
+.lm-talk .lm-compose{background:var(--wash);margin:19px 0 14px;border-radius:14px;border:1px solid var(--edge);padding:14px}
+.lm-talk .lm-compose:focus-within{border-color:var(--accent)}
+.lm-talk textarea{display:block;background:none;border:none;outline:none;resize:vertical;width:100%;min-height:100px;padding:1px;color:var(--ink);font:inherit;line-height:1.75}
+.lm-talk textarea::placeholder{color:var(--muted)}
+.lm-talk button,.lm-talk a{background:none;font:inherit;font-size:13px;font-weight:600;line-height:1.6;text-decoration:none!important;color:var(--accent)!important;cursor:pointer;border:0;padding:5px 0}
+.lm-talk :is(button,a):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.lm-talk .lm-go{border-radius:9px;background:var(--btn);color:#fff!important;padding:9px 15px}
+.lm-talk .lm-go:hover{filter:brightness(1.16)}
+.lm-talk .lm-note{margin:6px 0 18px}
+.lm-talk .lm-entry{padding:19px 0 12px;border-top:1px solid var(--edge)}
+.lm-talk .lm-entry .lm-entry{margin:12px 0 0 16px;padding:9px 0 0 16px;border-top:0;border-left:2px solid var(--edge)}
+.lm-talk .lm-body{white-space:pre-wrap;margin:9px 0 6px;line-height:1.8;max-height:26em;overflow:auto}
+.lm-talk .lm-avatar{background:var(--glow);color:var(--accent);border-radius:50%;text-align:center;width:32px;height:32px;font:700 16px/32px Arial}
+.lm-talk .lm-user{font-size:14px;font-weight:650}
+.lm-talk .lm-foot{border-top:1px solid var(--edge);margin-top:12px;padding-top:12px}
+.lm-talk [hidden]{display:none!important}
+@container(max-width:420px){.lm-talk .lm-go{width:100%}.lm-talk .lm-compose{padding:10px}.lm-talk .lm-head{font-size:18px}.lm-talk .lm-entry .lm-entry{margin-left:4px;padding-left:10px}}
