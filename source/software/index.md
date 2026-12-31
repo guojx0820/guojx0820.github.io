@@ -5,7 +5,20 @@ type: "software"
 top_img: https://luomublog.oss-cn-qingdao.aliyuncs.com/ImgHost/about.jpeg
 ---
 
-# RF-DETR 缺陷检测平台
+{% raw %}
+<div id="vision-tutorials" style="scroll-margin-top:85px">
+<p>视觉工坊 · 软件功能教程（无声流程示意）</p>
+<p>VisionPlatform　<a href="/vision-media/vp90.mp4">90 秒分章教程</a> · <a href="/vision-media/vp30.mp4">30 秒概览</a></p>
+<p>DeepTrainingPlatform　<a href="/vision-media/dt90.mp4">90 秒分章教程</a> · <a href="/vision-media/dt30.mp4">30 秒概览</a></p>
+</div>
+<script defer src="/vision-media/lessons.js"></script>
+{% endraw %}
+
+---
+
+# 历史版本 · RF-DETR 缺陷检测平台 v0.1.0
+
+> 以下说明和下载链接仅对应 v0.1.0。上方两套教程展示的功能不一定包含在此版本中。
 
 这是一套面向工业缺陷检测的 Windows 本地软件平台：前端是 **Tauri + React + TypeScript** 桌面软件，后端是 **Go Vision Core**，算法侧使用 **Python `.venv` + RF-DETR** 完成训练、导出 ONNX 和批量推理。
 
@@ -13,7 +26,7 @@ top_img: https://luomublog.oss-cn-qingdao.aliyuncs.com/ImgHost/about.jpeg
 
 ## 一、下载
 
-> 当前推荐使用 GitHub Release 下载。软件包不直接放在博客仓库里，避免大型二进制文件拖慢博客构建和 Git 历史。
+> 历史安装包通过 GitHub Release 下载。软件包不直接放在博客仓库里，避免大型二进制文件拖慢博客构建和 Git 历史。
 
 | 文件 | 用途 | 下载 |
 | --- | --- | --- |
